@@ -41,6 +41,9 @@ Game:
   FollowCardOnly: 只看追击牌
   DreamCardOnly: 只看梦境牌
   EndTurn: 结束回合
+  StartExtraTurn: 开始额外回合
+  EndTurnDeclared: 已宣告结束
+  DownedEffectsInactive: 濒死期间失效，解除濒死后恢复。
   BattleStart: 战斗开始
   PlayerTurn: 己方行动
   EnemyTurn: 敌方行动
@@ -141,7 +144,10 @@ Mod:
   ModList: 启用的 Mod 列表
 
 MainMenu:
-  NewGame: 新游戏
+  SinglePlayer: "单人游戏"
+  Multiplayer: "多人游戏"
+  ContinueMultiplayer: "继续多人游戏"
+  NewGame: 新单人游戏
   RestoreGame: 继续游戏
   AbandonGame: 放弃游戏
   Setting: 设定
@@ -160,6 +166,7 @@ MainMenu:
   InputName: 请设置一个存档名
   RandomNames: ["幻想的过客", "永夜观测者", "绯色之月", "幽冥蝶舞", "白玉楼剑客", "竹林迷途者", "月都逃亡者", "彼岸引渡人", "地底的心跳", "永远亭的月兔", "宵夜的妖怪", "结界守护者", "魔法人形使", "虹龙洞寻宝者", "见习天狗记者"]
   DeleteProfile: 确定要删除这段历史吗？
+  ProfileUnavailable: 档案读取失败
   EmptyProfile: 此段历史没有记载
   DeleteYes: 确定删除
   DeleteNo: 返回
@@ -169,6 +176,8 @@ MainMenu:
   LastPlayed: 最后游玩
 
 StartGame:
+  Random: '随机'
+  RandomDescription: '随机选择一名已解锁的角色和初始配置。多人模式下直接准备。'
   CharacterUnset: 请选择主人公
   DifficultyTitle: 请选择游戏难度
   Rate: 复杂程度
@@ -233,6 +242,10 @@ StartGame:
     <color=#dd7473>不需要我的帮助吗，哼！
 
 Museum:
+  Packs: 卡包
+  EnablePack: 启用卡包
+  UnpackedCards: 不属于任何卡包的卡牌
+  MultiplayerMode: 多人模式
   Increase: 正序
   Decrease: 逆序
   UpgradedFilter: 升级
@@ -1049,6 +1062,14 @@ Chat:
   #纯狐
 
 ErrorChat:
+  NoUltimateSkill: 我没有符卡。
+  DollUnavailable: 这个人偶已经不能用了。
+  MultiplayerCardQueued: 这张牌已经排进队列了。
+  MultiplayerQueueFull: 我的出牌队列满了。
+  MultiplayerInputWaiting: 等手牌准备好再出牌。
+  MultiplayerChoiceFirst: 先完成这次选择。
+  MultiplayerTurnExpired: 这个回合已经结束了。
+  MultiplayerCardChanged: 这张牌现在打不出去了。
   MoneyNotEnough: 没有足够金钱
   MoneyNotEnough.Reimu: ""
   MoneyNotEnough.Marisa: ""
@@ -1620,3 +1641,113 @@ Credits:
   German: 德语本地化
   Ukrainian: 乌克兰语本地化
   Hungarian: 匈牙利语本地化
+
+Gamerun:
+  Back: '返回'
+  Single: '单人模式'
+  Host: '多人模式主机'
+  Guest: '多人模式客机'
+  LastPlayed: '最近游玩／保存：{0}'
+  Duration: '游戏时长：{0}'
+  Puzzles: '难题：{0}'
+  Jades: '玉匣：{0}'
+  None: '无'
+  UnknownTime: '未知'
+  ReplaceWarning: "此模式已有游戏进度，开始另一局将替换以下存档："
+  OperationFailed: '无法读取或更新此游戏存档，现有存档已保留。'
+  ReplaceDeferred: '新游戏首次成功保存后替换此存档。'
+  SettlementPending: '多人存档异常'
+  SettlementConflict: '多人存档异常'
+
+Lobby:
+  JoinFailedPlayer: "{0} 未能加入"
+  JoinHostNewer: "连接失败：请更新游戏"
+  JoinGuestNewer: "连接失败：请房主更新游戏"
+  JoinPlayerOlder: "对方的游戏版本较旧。"
+  JoinPlayerNewer: "对方的游戏版本较新。"
+  JoinBuildMismatch: "游戏版本或配置不一致。"
+  JoinModMismatch: "联机 Mod 与房主不一致。"
+  JoinTimeout: "连接超时。"
+  JoinMissingMods: "本地缺少"
+  JoinExtraMods: "本地多出"
+  JoinModVersions: "版本差异（本地 → 房主）"
+  JoinMoreMods: "另有 {0} 项"
+  TurboMode: 高速模式x{0}
+  TurboModeHint: 建议在多人游戏中使用超过一倍速的游戏速度。
+  FriendsEmpty: "没有在好友列表中加载到活跃房间。"
+  FriendsUnavailable: "当前平台不支持好友列表。"
+  FriendsFailed: "好友列表加载失败，请刷新重试。"
+  FriendsRefreshing: "正在刷新好友房间……"
+  RefreshFriends: "刷新"
+  FriendAvailable: "加入游戏"
+  FriendFull: "房间已满"
+  FriendInGame: "游戏中"
+  FriendUnavailable: "暂不可用"
+  FriendIncompatible: "版本不兼容"
+  ConfigurationFailed: "无法应用对局设置，请检查当前大厅状态。"
+  CreateGame: "创建游戏"
+  JoinGame: "加入游戏"
+  Start: "开始游戏"
+  StartFailed: "无法开始多人游戏。"
+  Failed: "无法打开多人游戏大厅，请检查平台连接后重试。"
+  Ready: "准备"
+  Unready: "取消准备"
+  EmptySeat: "空位"
+  Ended: "此大厅已结束，请返回主菜单建立或加入其他大厅。"
+  Connecting: "正在连接大厅……"
+  ReturnToMenu: "请先返回主菜单，再加入多人游戏大厅。"
+
+MultiplayerUi:
+  Connection:
+    PlayerId: "玩家 ID：{0}"
+    Network: "网络延迟：{0}\n丢包率：{1}"
+    Reconnecting: "尝试重连中"
+    HostWaiting: "房主暂时无响应，正在等待连接恢复。"
+    ReturningToMenu: "{0} 已掉线，正在返回主菜单。"
+    Teammate: "队友"
+    Divergence: "检测到战斗同步不一致。"
+  Interruption:
+    CombatDiverged: "各端战斗状态不一致，对局已停止。请从存档重新组队。"
+    PeerClosed: "对方的游戏已关闭联机连接。"
+    PeerFault: "对方的游戏报告异常并关闭了连接。"
+    SteamTimeout: "Steam 联机连接超时。"
+    SteamOffline: "无法连接 Steam。请检查 Steam 在线状态。"
+    SteamRoute: "Steam 无法建立或维持联机线路。请检查网络后重试。"
+    SteamHandshake: "Steam 连接验证失败，请重新登录 Steam 后重试。"
+    Title: "连接中断"
+    MemberLeft: "大厅成员已离开或失去连接。"
+    HostLeft: "房主已离开大厅或失去连接。"
+    ConnectionLost: "与其他玩家的连接已断开。"
+    TimedOut: "等待联机响应超时。"
+    InvalidData: "联机数据校验失败。"
+    Unexpected: "游戏运行发生异常，无法继续当前会话。"
+
+  CharacterDeck: "{0} · 牌库"
+  ReadOnly: "正在查看其他玩家"
+  LabelValue: "{0}：{1}"
+  Lobby:
+    UnsupportedSize: "当前游戏仅支持 2–4 人，对战人数不正确。"
+  Rewards:
+    Waiting: "已结束领取 · 等待队友"
+    ChooseExhibit: "选择领取展品"
+    ConfirmStage: "确认进入下一幕"
+    CancelStage: "撤回前进确认"
+    RemoveCard: "移除：{0}"
+    SkipOne: "跳过这项奖励"
+  Save:
+    Failed: "多人存档保存失败，上一份存档已保留。是否重试保存？"
+    RetryHint: "确认后将在当前对局可保存时重试；取消则继续保留上一份存档。"
+    ResultFailed: "结果保存失败，已保留本次结算。请检查存储空间后重试。"
+  Status:
+    Duration: "（{0} 回合）"
+    Inactive: "（失效）"
+  Station:
+    Option: "选项 {0}"
+    ShopItem: "{0} — {1} 金钱"
+    ShopSoldOut: "{0} — {1} 金钱（已售罄）"
+    UpgradeCard: "升级：{0} — {1} 金钱"
+    RemoveCard: "移除：{0} — {1} 金钱"
+    FinishShopping: "结束购物"
+    PaidCardService: "{0}：{1} — {2} 金钱"
+    CarePrompt: "选择照护的队友"
+    CareTarget: "{0}：{1}/{2} 生命。回复 {3} 点生命（受治疗效果影响）。"
