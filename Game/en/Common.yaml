@@ -57,6 +57,10 @@ Game:
   DreamCardOnly: Show Dream Cards
   IllustratorOrder: Illustrator
   KickerPrefer: Prioritize Kicker Costs
+  StartExtraTurn: Start Extra Turn
+  EndTurnDeclared: Ending Turn
+  DownedEffectsInactive: Effects inactive as this player is downed. Reviving the player
+    will reapply the effects.
 UI:
   Display: Show
   Hide: Hide
@@ -102,7 +106,7 @@ UI:
     SelectAllSameColorBaseMana: Select All of One Color
   GamepadSideCloseHint: Press {0} to close
 MainMenu:
-  NewGame: New Run
+  NewGame: New Run (Single Player)
   RestoreGame: Continue Run
   AbandonGame: Abandon Run
   Setting: Settings
@@ -144,6 +148,10 @@ MainMenu:
   - Puppeteer
   - Dragon Miner
   - Tengu Reporter
+  SinglePlayer: Single Player
+  ContinueMultiplayer: Continue Run (Multiplayer)
+  Multiplayer: Multiplayer
+  ProfileUnavailable: Failed to load profile.
 StartGame:
   StartMoney: Starting Money
   StartHp: Starting Life
@@ -194,6 +202,9 @@ StartGame:
     \ for this game and will not change after restarting the game.\n\n<color=#dd7473>You\
     \ don't need my help? Hmph!"
   StoryModeNotReady: Story Mode is coming soon.
+  Random: Random Select
+  RandomDescription: Selects a random character and loadout. In multiplayer, skips
+    to the ready screen.
 Museum:
   UpgradedFilter: Upgraded
   Rarity: Rarity
@@ -238,6 +249,10 @@ Museum:
   UnRevealed: Unseen
   Increase: Ascending
   Decrease: Descending
+  Packs: Booster Packs
+  EnablePack: Enable Pack
+  UnpackedCards: Cards not in a Booster Pack
+  MultiplayerMode: Multiplayer
 Setting:
   Main: General
   Preference: Gameplay
@@ -767,6 +782,11 @@ ErrorChat:
   NoUltimateSkill: I don't have a Spell Card.
   MultiplayerCardQueued: Card already in queue.
   MultiplayerQueueFull: My queue is full.
+  DollUnavailable: That doll is unavailable.
+  MultiplayerTurnExpired: Our turn is over.
+  MultiplayerChoiceFirst: I have to wait for an ally to finish their choice.
+  MultiplayerInputWaiting: I have to wait until my hand is ready.
+  MultiplayerCardChanged: The specified caard has changed.
 Explain:
   Title: Note
   LoseShinning: You can always find cards exclusive to the character you're playing
@@ -1018,6 +1038,9 @@ Lobby:
   JoinExtraMods: Excess Mods
   JoinModVersions: Different Version (Local -> Host)
   JoinMoreMods: 'Additional Mods: {0}'
+  JoinBuildMismatch: Players aren't on the same version.
+  JoinModMismatch: Players aren't using the same mods.
+  JoinTimeout: Connection Timed Out
 MultiplayerUi:
   Lobby:
     UnsupportedSize: Lobbies can only support 2-4 players.
@@ -1027,6 +1050,8 @@ MultiplayerUi:
     HostWaiting: Waiting on host response...
     ReturningToMenu: '{0} went offline. Returning to menu...'
     Network: "Latency: {0}\nPacket Loss: {1}"
+    Teammate: Ally
+    Divergence: The combat state has desynced.
   CharacterDeck: "{0}'s Library"
   LabelValue: '{0}: {1}'
   Rewards:
@@ -1045,6 +1070,8 @@ MultiplayerUi:
     FinishShopping: Done Shopping
     PaidCardService: '{0}: {1} ~ {2} Money'
     Option: Option {0}
+    CarePrompt: Select an ally to mend.
+    CareTarget: '{0}: {1}/{2} Life. Can gain {3} life from being mended.'
   Interruption:
     SteamTimeout: Steam connection timed out.
     SteamOffline: Unable to connect to Steam. Check Steam's status.
@@ -1058,5 +1085,18 @@ MultiplayerUi:
     TimedOut: Connection timed out.
     InvalidData: Data validation failed.
     Unexpected: An unexpected error occurred. Suspending game.
+    CombatDiverged: The session was paused because the combat state has desynced.
+      Reload the file and rejoin the lobby.
   Save:
     Failed: Failed to save. Previous safe has been kept. Try again?
+Gamerun:
+  Jades: 'Jade Box: {0}'
+  None: N/A
+  UnknownTime: Unknown
+  Puzzles: 'Requests: {0}'
+  Back: Back
+  Single: Single Player
+  Host: Multiplayer (Host)
+  Guest: Multiplayer (Guest)
+  Duration: 'Run Time: {0}'
+  LastPlayed: 'Last Played/ Saved: {0}'
