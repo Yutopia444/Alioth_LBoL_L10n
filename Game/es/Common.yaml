@@ -56,6 +56,10 @@ Game:
   DreamCardOnly: Mostrar cartas soñadas
   IllustratorOrder: Ilustrador
   KickerPrefer: Priorizar los costes de estímulo
+  StartExtraTurn: Empezar turno extra
+  EndTurnDeclared: Finalizar turno
+  DownedEffectsInactive: Los efectos están inactivos porque este jugador está incapacitado.
+    Al resucitarlo, los efectos volverán a aplicarse.
 Explain:
   Title: Nota
   RollCard: "|Descubre cartas a través de las recompensas de cartas|\n\nSolo puedes\
@@ -229,7 +233,7 @@ MainMenu:
   Credits: Créditos
   StartDate: <size=80%>Fecha de inicio
   PlayedTime: Tiempo jugado
-  NewGame: Nueva partida
+  NewGame: Nueva partida (Un jugador)
   RestoreGame: Continuar partida
   SelectProfile: Seleccionar perfil
   InputName: Introducir nombre de perfil
@@ -264,6 +268,10 @@ MainMenu:
   - Titiritera
   - Dracominera
   - Reportera tengu
+  SinglePlayer: Un jugador
+  Multiplayer: Multijugador
+  ContinueMultiplayer: Continuar partida (Multijugador)
+  ProfileUnavailable: No se pudo cargar el perfil.
 StartGame:
   JadeBoxLock: El modo caja de jade estará disponible al desbloquear el nivel 10.
   NoStoryMode: "El modo historia solo se puede jugar con Reimu Hakurei."
@@ -316,6 +324,9 @@ StartGame:
     \ resultados aleatorios se determinan para este juego y no cambiarán después de\
     \ reiniciar el juego.\n\n<color=#dd7473>¡No necesitas mi ayuda, Hmph!"
   StoryModeNotReady: El modo historia estará disponible próximamente.
+  Random: Selección aleatoria
+  RandomDescription: Selecciona un personaje y un equipamiento aleatorio. En el modo
+    multijugador, pasa directamente a la pantalla de confirmación.
 Setting:
   Key: Controles
   ResetDefault: Por defecto
@@ -553,6 +564,10 @@ Museum:
   UnRevealed: No visto
   RevealDescription: Ver una carta en el juego es suficiente para que cuente como
     vista, independientemente de si fue seleccionada o comprada.
+  Packs: Sobres de cartas
+  UnpackedCards: Cartas no incluidas en sobres
+  EnablePack: Habilitar sobre
+  MultiplayerMode: Multijugador
 System:
   EA: 'Acceso anticipado: No representa la calidad final.'
   NoJadeBox:
@@ -807,8 +822,8 @@ Cards:
   UpgradePrice: "Coste: {0} <sprite=\"Gold\" name=\"gold\">\nDinero: {1} <sprite=\"\
     Gold\" name=\"gold\">"
   NotInPool: No está en el grupo de recompensas de cartas
-  PackName: Paquete de cartas
-  PackTitle: Paquete de cartas activado
+  PackName: Sobres de cartas
+  PackTitle: Sobres de cartas activado
   PackNone: Nada
   PackTooltip: '{0}{1}'
   PackEnabledSuffix: (Activado)
@@ -850,6 +865,14 @@ ErrorChat:
   Tired: Estoy tan agotada...
   LowMagic: Esta muñeca no tiene suficiente magia.
   CantFraud: Este truco barato no me engañará.
+  MultiplayerCardChanged: La carta seleccionada ha cambiado.
+  MultiplayerTurnExpired: Nuestro turno ha terminado.
+  MultiplayerInputWaiting: Tengo que esperar hasta que mi mano esté preparada.
+  MultiplayerQueueFull: Mi cola de cartas está llena.
+  MultiplayerCardQueued: Esta carta ya está en la cola.
+  DollUnavailable: Esa muñeca no esta disponible.
+  MultiplayerChoiceFirst: Debo esperar a que una compañera termine su elección.
+  NoUltimateSkill: No tengo una carta mágica
 TopInfo:
   Original: 'Original:'
   Artist: 'Arreglo:'
@@ -969,3 +992,122 @@ SelectCard:
 Mod:
   PlayingMod: Jugando con mods
   ModList: Lista de mods
+MultiplayerUi:
+  Station:
+    CareTarget: '{0}: {1}/{2} Vida. Puede curar {3} de vida al ser sanado.'
+    CarePrompt: Selecciona a una compañera para sanarla.
+    PaidCardService: '{0}: {1} ~ {2} Dinero'
+    FinishShopping: Termine de comprar
+    RemoveCard: 'Remover: {0} ~ {1} Dinero'
+    UpgradeCard: 'Mejorar: {0} ~ {1} Dinero'
+    ShopSoldOut: '{0} ~ {1} Dinero (Agotado)'
+    ShopItem: '{0} ~ {1} Dinero'
+    Option: Opción {0}
+  Save:
+    ResultFailed: No se han podido guardar los resultados. Los datos actuales se han
+      conservado. Comprueba el espacio de almacenamiento disponible e inténtalo de
+      nuevo.
+    RetryHint: El juego intentará guardar los datos la próxima vez que sea posible.
+      De lo contrario, se conservarán los datos del último guardado.
+    Failed: Error al guardar. Se ha conservado el guardado anterior. ¿Quieres intentarlo
+      de nuevo?
+  Connection:
+    Teammate: Compañera
+    Divergence: El estado del combate se ha desincronizado.
+    ReturningToMenu: '{0} se desconectó. Regresando al menú...'
+    HostWaiting: Esperando la respuesta del anfitrión...
+    Reconnecting: Reconectando...
+    Network: "Latencia: {0}\nPérdida de paquetes: {1}"
+    PlayerId: 'ID del jugador: {0}'
+  Interruption:
+    CombatDiverged: La sesión se ha pausado porque el estado del combate se ha desincronizado.
+      Carga de nuevo el archivo y vuelve a unirte a la sala.
+    ConnectionLost: Se ha perdido la conexión con la sala.
+    HostLeft: El anfitrión ha dejado la sala.
+    MemberLeft: Un jugador ha dejado la sala.
+    Title: Error de conexión
+    SteamHandshake: No se ha podido conectar con Steam. Inicia sesión en Steam e inténtalo
+      de nuevo.
+    SteamRoute: Steam no ha podido establecer conexión. Comprueba tu conexión e inténtalo
+      de nuevo.
+    SteamOffline: No se ha podido conectar con Steam. Comprueba el estado de Steam.
+    SteamTimeout: Se ha agotado el tiempo de conexión con Steam.
+    PeerFault: Un jugador ha sufrido un error y se ha desconectado.
+    PeerClosed: Un jugador se ha desconectado.
+    Unexpected: Se ha producido un error inesperado. Se suspenderá la partida.
+    InvalidData: La validación de datos ha fallado.
+    TimedOut: Se ha agotado el tiempo de conexión.
+  Rewards:
+    ChooseExhibit: Selecciona una exhibición
+    Waiting: ¡Recompensas reclamadas! Esperando a los demás jugadores...
+    CancelStage: Cancelar
+    ConfirmStage: Al siguiente acto
+    SkipOne: Saltar recompensa
+    RemoveCard: 'Remover: {0}'
+  Lobby:
+    UnsupportedSize: Las salas solo pueden tener entre 2 a 4 jugadores
+  LabelValue: '{0}: {1}'
+  ReadOnly: Viendo a una compañera...
+  CharacterDeck: Biblioteca de {0}
+  Status:
+    Duration: ({0} Ronda)
+    Inactive: (Inactivo)
+Lobby:
+  JoinGuestNewer: Error de conexión. Pide al anfitrión que actualice el juego.
+  JoinTimeout: Se ha agotado el tiempo de conexión
+  JoinBuildMismatch: Los jugadores no tienen la misma versión del juego.
+  FriendUnavailable: No disponible
+  FriendFull: Sala llena
+  RefreshFriends: Actualizar
+  FriendsRefreshing: Actualizando…
+  FriendsFailed: No se ha podido cargar la lista. Actualízala y vuelve a intentarlo.
+  FriendsUnavailable: La lista de amigos no está disponible actualmente en esta plataforma.
+  FriendsEmpty: No se encontraron salas activas.
+  TurboModeHint: Se recomienda establecer una velocidad superior a 2x para el modo
+    multijugador.
+  TurboMode: Modo turbo {0}x
+  JoinMoreMods: 'Mods adicionales: {0}'
+  FriendInGame: Dentro del juego
+  FriendAvailable: Unirse a la partida
+  JoinModVersions: Diferencia de versión (Local → Anfitrión)
+  JoinExtraMods: Mods adicionales
+  JoinMissingMods: Mods faltantes
+  JoinModMismatch: Los jugadores no están utilizando los mismos mods.
+  JoinPlayerNewer: El jugador tiene instalada una versión más nueva del juego.
+  JoinPlayerOlder: El jugador tiene instalada una versión antigua del juego.
+  JoinHostNewer: Error de conexión. Actualiza el juego a la última versión.
+  JoinFailedPlayer: '{0} no ha podido unirse'
+  Start: Iniciar partida
+  EmptySeat: Vacio
+  Ready: ¡Listo!
+  Unready: Preparandose
+  Failed: No se pudo abrir la sala. Comprueba tu conexión y vuelve a intentarlo.
+  StartFailed: No se ha podido iniciar la partida.
+  JoinGame: Unirse a la sala
+  CreateGame: Crear nueva sala
+  ConfigurationFailed: No ha sido posible guardar los cambios. Comprueba el estado
+    de la sala.
+  FriendIncompatible: Versión incompatible
+  ReturnToMenu: Regresa al menú principal y vuelve a entrar en la sala.
+  Connecting: Conectando…
+  Ended: La sala se ha cerrado. Vuelve al menú para crear una nueva sala o unirte
+    a otra.
+Gamerun:
+  ReplaceDeferred: Sobrescribir los datos guardados cuando se complete el primer guardado
+    de la nueva partida.
+  ReplaceWarning: 'Este archivo contiene una partida en curso. Si inicias una nueva
+    partida, se sobrescribirán los siguientes datos:'
+  Back: Atrás
+  Host: Multijugador (Anfitrión)
+  Guest: Multijugador (Invitado)
+  LastPlayed: 'Última vez jugado / Guardado: {0}'
+  Duration: 'Tiempo de juego: {0}'
+  Puzzles: 'Solicitudes: {0}'
+  Jades: 'Caja de jade: {0}'
+  None: No disponible
+  UnknownTime: Desconocido
+  SettlementConflict: Error en los datos de guardado del modo multijugador
+  SettlementPending: Error en los datos de guardado del modo multijugador
+  OperationFailed: No se ha podido acceder ni actualizar el guardado actual. Se han
+    conservado los datos del guardado anterior.
+  Single: Un solo jugador
