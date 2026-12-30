@@ -101,6 +101,10 @@ Game:
   OtherCards: Autre Carte 
   IllustratorOrder: par Illustrateur
   KickerPrefer: Prioriser les coûts de Stimulus
+  StartExtraTurn: Début de Tour Supplémentaire
+  EndTurnDeclared: Tour Fini
+  DownedEffectsInactive: Effets inactifs car ce joueur est abattu. Ramener à la vie
+    le joueur réappliquera les effets.
 Explain:
   Title: Note
   LoseShinning: Vous pouvez toujours trouver des cartes exclusives au personnage avec
@@ -165,7 +169,7 @@ MainMenu:
   StartDate: Débuté le
   PlayedTime: Temps Joué
   LastPlayed: Dernier Joué
-  NewGame: Nouvelle Partie
+  NewGame: Nouvelle Partie (Solo)
   History: Historique des parties
   DeleteProfile: Supprimer ce profil ?
   RandomNames:
@@ -184,6 +188,10 @@ MainMenu:
   - Marionnettiste
   - Insecte Friqué
   - Reporter Tengu
+  ProfileUnavailable: Le chargement du profil a échoué.
+  Multiplayer: Multijoueur
+  SinglePlayer: Joueur Solo
+  ContinueMultiplayer: Continuer la Partie (Multijoueur)
 StartGame:
   CharacterUnset: Veuillez sélectionner un personnage
   Rate: Complexité
@@ -241,6 +249,9 @@ StartGame:
     \ pas après un redémarrage du jeu.\n\n<color=#dd7473>Ohohohoho—ressentez mon pouvoir\
     \ !"
   StoryModeNotReady: Le mode histoire arrive bientôt.
+  RandomDescription: Sélectionne un personnage aléatoire et un set de cartes. En multijoueur,
+    passe directement à l'écran de confirmation.
+  Random: Sélection Aléatoire
 Museum:
   UpgradedFilter: Amélioré
   CardStyleFilter: Style
@@ -284,6 +295,10 @@ Museum:
   UnRevealed: Cartes Inconnues
   RevealDescription: Voir une carte dans le jeu suffit pour qu'elle soit considérée
     comme révélée, peu importe qu'elle soit sélectionnée ou achetée.
+  EnablePack: Activer les Packs d'Extension
+  Packs: Packs de Cartes
+  UnpackedCards: Cartes non incluses dans un Pack d'Extension
+  MultiplayerMode: Multijoueur
 Setting:
   Main: Géneral
   Preference: Jouabilité
@@ -610,6 +625,14 @@ ErrorChat:
   Tired: Je suis tellement épuisée...
   LowMagic: Cette poupée n'a pas assez de magie.
   CantFraud: Ces tours grossiers ne me duperont pas.
+  NoUltimateSkill: Je n'ai pas de carte sort.
+  DollUnavailable: Cette poupée n'est pas disponible.
+  MultiplayerCardQueued: Carte déjà en file d'attente.
+  MultiplayerQueueFull: Ma file d'attente est pleine.
+  MultiplayerInputWaiting: Je dois attendre que ma main soit prête.
+  MultiplayerChoiceFirst: Je dois attendre qu’un allié termine ses choix.
+  MultiplayerTurnExpired: Notre tour est terminé.
+  MultiplayerCardChanged: La carte spécifiée a changé.
 Debut:
   EirinChats:
   - Arrête de tourner en rond, {0}
@@ -1002,3 +1025,122 @@ SelectCard:
 Mod:
   PlayingMod: Jouer avec des mods
   ModList: Liste des mods
+MultiplayerUi:
+  Station:
+    RemoveCard: 'Supprimer : {0} ~ {1} Argent'
+    CareTarget: '{0}: {1}/{2} Vie. Peut gagner {3} vies en étant réparé.'
+    CarePrompt: Sélectionnez un allié à réparer.
+    PaidCardService: '{0}: {1} ~ {2} Argent'
+    FinishShopping: Achat Terminé
+    UpgradeCard: 'Améliorer : {0} ~ {1} Argent'
+    ShopSoldOut: '{0} ~ {1} Argent (épuisé)'
+    ShopItem: '{0} ~ {1} Argent'
+    Option: Option {0}
+  Save:
+    ResultFailed: Les résultats n'ont pas pu être sauvegardés. Données actuelles conservées.
+      Veuillez vérifier la place disponible et réessayer.
+    Failed: Impossible de sauvegarder. La sauvegarde précédente a été conservée. Réessayer
+      ?
+    RetryHint: Le jeu essaiera de sauvegarder la prochaine fois qu'une sauvegarde
+      sera possible. Sinon, les données de sauvegarde précédentes resteront.
+  LabelValue: '{0}: {1}'
+  ReadOnly: Regarde un allié...
+  Interruption:
+    TimedOut: Le délai de connexion a expiré.
+    Unexpected: Une erreur inattendue s'est produite. Le jeu est interrompu.
+    InvalidData: Échec de la validation des données.
+    HostLeft: L'organisateur a quitté le salon.
+    ConnectionLost: Déconnecté du salon.
+    MemberLeft: Un joueur a quitté le salon.
+    Title: Erreur de connexion
+    SteamHandshake: Échec de la connexion à Steam. Veuillez vous connecter à Steam
+      et réessayer.
+    SteamRoute: Steam n'a pas pu établir de connexion. Vérifiez votre connexion et
+      réessayez.
+    SteamOffline: Impossible de se connecter à Steam. Vérifiez l'état de Steam.
+    SteamTimeout: Le délai d'attente de la connexion à Steam a expiré.
+    PeerFault: Un joueur a rencontré une erreur et a été déconnecté.
+    PeerClosed: Un joueur s'est déconnecté.
+    CombatDiverged: La session a été mise en pause car l'état du combat n'est plus
+      synchronisé. Rechargez le fichier et rejoignez à nouveau le salon.
+  CharacterDeck: Bibliothèque de {0}
+  Connection:
+    Divergence: La synchronisation de l'état de combat a été perdue.
+    Teammate: Allié
+    ReturningToMenu: "{0} s'est déconnecté. Retour au menu..."
+    HostWaiting: En attente d'une réponse du serveur...
+    Reconnecting: Rétablissement de la connexion...
+    Network: "Latence: {0}\nPerte de paquets: {1}"
+    PlayerId: 'ID du joueur: {0}'
+  Status:
+    Inactive: (Inactif)
+    Duration: (Tour {0})
+  Rewards:
+    SkipOne: Passer la Récompense
+    RemoveCard: 'Supprimer : {0}'
+    CancelStage: Annuler
+    ConfirmStage: Acte Suivant
+    ChooseExhibit: Choisissez une Merveille
+    Waiting: Récompenses réclamées ! En attente des autres joueurs...
+  Lobby:
+    UnsupportedSize: Les salons ne peuvent accueillir que 2 à 4 joueurs.
+Lobby:
+  Failed: Impossible de lancer une session. Vérifiez votre connexion et réessayez.
+  ConfigurationFailed: Les paramètres n'ont pas pu être appliqués. Veuillez vérifier
+    l'état du salon.
+  FriendUnavailable: Indisponible
+  FriendInGame: En jeu
+  FriendAvailable: Rejoindre la partie
+  FriendsRefreshing: Actualisation…
+  FriendsFailed: Impossible de charger la liste. Veuillez actualiser la page et réessayer.
+  JoinModVersions: Version différente (Locale → Hôte)
+  JoinPlayerNewer: Le joueur utilise actuellement une version plus récente du jeu.
+  JoinGuestNewer: Échec de la connexion. Demandez à l'hôte de mettre à jour son jeu.
+  JoinPlayerOlder: Le joueur utilise actuellement une ancienne version du jeu.
+  JoinHostNewer: Échec de la connexion. Veuillez mettre à jour votre jeu pour obtenir
+    la dernière version.
+  JoinFailedPlayer: "{0} n'a pas pu rejoindre"
+  FriendsUnavailable: La liste d'amis n'est actuellement pas prise en charge sur cette
+    plateforme.
+  FriendsEmpty: Aucun salon actif.
+  TurboModeHint: Il est recommandé de régler une vitesse supérieure à 2x pour le mode
+    multijoueur.
+  TurboMode: Turbo Mode {0}x
+  JoinMoreMods: 'Mods supplémentaires: {0}'
+  JoinExtraMods: Mods superflus
+  JoinMissingMods: Mods manquants
+  JoinTimeout: Délai d'attente de connexion dépassé
+  JoinModMismatch: Les joueurs n'utilisent pas les mêmes mods.
+  JoinBuildMismatch: Les joueurs n'utilisent pas la même version.
+  FriendFull: Salon plein
+  RefreshFriends: Actualiser
+  Ready: Prêt !
+  StartFailed: Impossible de lancer une session.
+  Start: Commencer la partie
+  JoinGame: Rejoindre un salon
+  CreateGame: Créer un salon
+  FriendIncompatible: Version incompatible.
+  ReturnToMenu: Veuillez revenir au menu principal, puis rejoindre le salon.
+  Connecting: Connexion en cours…
+  Ended: Le salon a été fermé. Retournez au menu pour créer ou rejoindre un salon.
+  EmptySeat: Vide
+  Unready: Pas prêt
+Gamerun:
+  ReplaceDeferred: Remplace les données sauvegardées après la première sauvegarde
+    réussie dans la nouvelle partie.
+  ReplaceWarning: "Ce fichier contient une partie en cours. Le lancement d'une nouvelle\
+    \ partie écrasera les éléments suivants:"
+  Single: Joueur solo
+  Back: Retour
+  UnknownTime: Inconnu
+  None: Indisponible
+  Jades: 'Boîte de jade: {0}'
+  Puzzles: 'Exigences: {0}'
+  Duration: 'Durée: {0}'
+  LastPlayed: 'Dernière partie jouée / Enregistrée: {0}'
+  Guest: Multijoueur (Invité)
+  Host: Multijoueur (Hôte)
+  SettlementConflict: Erreur de sauvegarde en mode multijoueur
+  SettlementPending: Erreur de sauvegarde en mode multijoueur
+  OperationFailed: Impossible de lire ou de mettre à jour la sauvegarde actuelle.
+    Les données de la sauvegarde précédente ont été conservées.
