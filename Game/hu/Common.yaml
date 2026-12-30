@@ -57,6 +57,10 @@ Game:
   UnknownCard: Ismeretlen kártya
   OtherCards: Más kártyák 
   KickerPrefer: Inger költségek előnyöztetése
+  DownedEffectsInactive: A játékos ki van ütve, ezért a hatások inaktívak. A játékos
+    újraélesztése ismételten felruházza a hatásokat.
+  StartExtraTurn: Extra forduló kezdete
+  EndTurnDeclared: Forduló vége
 Ultimate:
   ConsumePower: 'Erő költség <sprite="Point" name="Power">: {0}'
   MaxPower: 'Legmagasabb töltöttség: {0}'
@@ -144,6 +148,10 @@ Museum:
   Unlock: Megszerezve
   NotUnlock: Nincs megszerezve
   TextFilterHint: Szűrő szöveg
+  Packs: Kártyacsomagok
+  EnablePack: Csomag engedélyezése
+  UnpackedCards: Kártyacsomagon kívüli kártyák
+  MultiplayerMode: Többjátékos mód
 Lifetime:
   OldDataHint: A v1.3.15 frissítés előtt, az összes karakterrel játszott idő egyben
     volt mérve, nem külön-külön.
@@ -593,7 +601,7 @@ MainMenu:
   ComplexRules: Haladó szabályok
   Licenses: Licenszek
   LastPlayed: Utóljára játszott
-  NewGame: Új futam
+  NewGame: Új futam (Egyjátékos mód)
   RestoreGame: Futam folytatása
   AbandonGame: Futam eldobása
   Setting: Beállítások
@@ -630,6 +638,10 @@ MainMenu:
   - Bábmester
   - Kincsvadász
   - Tengu Riporter
+  SinglePlayer: Egyjátékos mód
+  Multiplayer: Többjátékos mód
+  ContinueMultiplayer: Futam folytatása (Többjátékos mód)
+  ProfileUnavailable: Profil betöltése sikertelen.
 StartGame:
   FreeMode: Szabad mód
   FreeDescription: "Oldd meg a problémát a kedvenc karaktereiddel\nA legtöbb történet-beszéd\
@@ -681,6 +693,9 @@ StartGame:
     Ebben a játékban véletlenszerű eredmények előre elrendeltek, és a játék újraindítása\
     \ után nem változnak.\n\n<color=#dd7473>Ohohhohó! Kóstolgasd az erőm!"
   StoryModeNotReady: A történet mód hamarosan kész.
+  Random: Véletlenül választ
+  RandomDescription: Véletlen karaktert és felszerelést választ. Többjátékos módban,
+    átlépi a készenléti képernyőt.
 GameResult:
   Abandon: Otthagyva
   ReturnHint: Kattints bárhova hogy visszatérj a főmenübe
@@ -1437,6 +1452,11 @@ ErrorChat:
   NoAbilityCardInHand.Cirno: '  '
   NoAbilityCardInHand.Koishi: '  '
   CantFraud: Ilyen olcsó trükkel nem vágsz at.
+  NoUltimateSkill: Nincs elég erő a Varázskártya kijátszásához.
+  DollUnavailable: Ez a báb már nem elérhető.
+  MultiplayerCardQueued: Ez a kártya már a várakozási sorban van.
+  MultiplayerQueueFull: A várakozási sor tele van.
+  MultiplayerTurnExpired: Forduló befejeződött.
 Debut:
   EirinChats:
   - Ne tétovázz, {0}.
@@ -1537,3 +1557,97 @@ Gap:
 Mod:
   PlayingMod: Játék modokkal
   ModList: Modlista
+MultiplayerUi:
+  Interruption:
+    Unexpected: Váratlan hiba történt. Játék felfüggesztése.
+    CombatDiverged: A játékmenet szünetel, mert a csataállapot deszinkronizált. Töltsd
+      újra a fájlt és csatlakozz újra a szobába.
+    SteamRoute: Steam kapcsolat létrehozása sikertelen. Kérlek ellenőrizd az internetkapcsolatot
+      és próbáld meg újra.
+    SteamTimeout: Steam kapcsolat időtúllépés
+    SteamOffline: Nem lehet elérni a Steamet. Nézd meg a Steam állapotát.
+    SteamHandshake: Steam kapcsolat sikertelen. Kérlek jelentkezz be Steamre és próbáld
+      újra.
+    Title: Kapcsolati hiba
+    MemberLeft: Egy játékos elhagyta a szobát.
+    HostLeft: A házigazda elhagyta a szobát.
+    ConnectionLost: Lecsatlakoztál a szobából.
+    TimedOut: Kapcsolati időtúllépés.
+    InvalidData: Adatvalidáció sikertelen.
+  Station:
+    ShopSoldOut: '{0} ~ {1} Arany (Elfogyott)'
+    ShopItem: '{0} ~ {1} Arany'
+    RemoveCard: 'Töröl: {0} ~ {1} Arany'
+    UpgradeCard: 'Fejleszt: {0} ~ {1} Arany'
+    FinishShopping: Befejezte a vásárlást
+    Option: Opció {0}
+    PaidCardService: '{0}: {1} ~ {2} Arany'
+    CarePrompt: Válassz egy csapattársat és gyógyítsd meg.
+    CareTarget: '{0} {1}/{2} Életerő. {3} életerőt kapna a gyógyításból.'
+  Connection:
+    HostWaiting: Várakozás a házigazda válaszára...
+    PlayerId: 'Játékos ID: {0}'
+    Reconnecting: Újracsatlakozás
+    Teammate: Csapattárs
+    Divergence: A csataállapot deszinkronizált.
+    Network: "Késleltetés: {0}\nCsomagvesztés: {1}"
+    ReturningToMenu: '{0} offline lett. Visszalépés a menübe...'
+  CharacterDeck: '{0} Könyvtára'
+  LabelValue: '{0}: {1}'
+  Lobby:
+    UnsupportedSize: Egy szoba csak 2-4 játékost támogat.
+  Rewards:
+    Waiting: Jutalmak begyűjtve! Várakozás a többi játékosra...
+    ChooseExhibit: Válassz egy Kiállítási Tárgyat
+    RemoveCard: 'Töröl: {0}'
+    SkipOne: Jutalom átlépése
+  Status:
+    Duration: (Forduló {0})
+    Inactive: (Inaktív)
+Lobby:
+  EmptySeat: Üres hely
+  TurboMode: Turbó mód {0}x
+  FriendsUnavailable: Barátlista jelenleg nem támogatott ezen a platformon.
+  JoinGame: Csatlakozás a szobához
+  Failed: Futam indítása nem lehetséges. Kérlek ellenőrizd az internetkapcsolatod
+    és próbáld újra.
+  JoinFailedPlayer: '{0} csatlakozása sikertelen.'
+  JoinBuildMismatch: A játékosok nem ugyanazon a játékverzión vannak.
+  JoinModMismatch: A játékosok nem ugyanazokat a modokat használják.
+  JoinTimeout: Csatlakozási időtúllépés
+  JoinMissingMods: Hiányzó modok
+  JoinExtraMods: Többlet modok
+  RefreshFriends: Újratöltés
+  Start: Játék indítása
+  Ready: Készen áll
+  Unready: Nem áll készen
+  JoinHostNewer: Kapcsolat megszakadt. Kérlek frissítsd a játékod a legújabb verzióra.
+  JoinGuestNewer: Kapcsolat megszakadt. Jelezd a házigazdának hogy frissítse a játékát.
+  JoinPlayerOlder: A játékos egy régebbi játékverziót használ.
+  JoinPlayerNewer: A játékos egy újabb játékverziót használ.
+  TurboModeHint: Többjátékos módhoz 2x-nél gyorsabb sebesség ajánlott.
+  FriendsEmpty: Nincs aktív szoba.
+  FriendsFailed: Barátlista betöltése sikertelen. Kérlek frissítsd és próbáld újra.
+  FriendsRefreshing: Frissítés…
+  FriendAvailable: Csatlakozás a játékhoz
+  FriendFull: Tele a szoba
+  FriendInGame: Játékban
+  FriendUnavailable: Elérhetetlen
+  FriendIncompatible: Összeférhetetlen verzió
+  CreateGame: Új szoba
+  StartFailed: Futam indítása nem lehetséges
+  Ended: A szoba befejeződött. Lépj vissza a menübe, hogy újat készíts, vagy lépj
+    be egybe.
+  Connecting: Csatlakozás…
+  ReturnToMenu: Kérlek lépj vissza a főmenübe, és utána csatlakozz a szobához.
+Gamerun:
+  Back: Mégse
+  Single: Egyjátékos mód
+  Host: Többjátékos mód (Házigazda)
+  Guest: Többjátékos mód (Vendég)
+  LastPlayed: 'Utóljára játszott/mentett: {0}'
+  Duration: 'Futamidő: {0}'
+  Puzzles: 'Kérések: {0}'
+  Jades: 'Jádedoboz: {0}'
+  None: Nincs
+  UnknownTime: Ismeretlen
