@@ -1041,6 +1041,7 @@ Lobby:
   JoinBuildMismatch: Players aren't on the same version.
   JoinModMismatch: Players aren't using the same mods.
   JoinTimeout: Connection Timed Out
+  ConfigurationFailed: Settings could not be applied. Please check room status.
 MultiplayerUi:
   Lobby:
     UnsupportedSize: Lobbies can only support 2-4 players.
@@ -1059,6 +1060,8 @@ MultiplayerUi:
     SkipOne: Skip Reward
     Waiting: Rewards claimed! Waiting on other players...
     ChooseExhibit: Select an Exhibit
+    ConfirmStage: To Next Act
+    CancelStage: Cancel
   Status:
     Duration: (Round {0})
     Inactive: (Inactive)
@@ -1087,8 +1090,15 @@ MultiplayerUi:
     Unexpected: An unexpected error occurred. Suspending game.
     CombatDiverged: The session was paused because the combat state has desynced.
       Reload the file and rejoin the lobby.
+    PeerClosed: A player has disconnected.
+    PeerFault: A player ran into an error and disconnected.
   Save:
     Failed: Failed to save. Previous save has been kept. Try again?
+    RetryHint: The game will try to save the next time a save is possible. Otherwise,
+      previous save data will remain.
+    ResultFailed: Results could not be saved. Current data retained. Please check
+      available storage and try again.
+  ReadOnly: Viewing an ally...
 Gamerun:
   Jades: 'Jade Box: {0}'
   None: N/A
@@ -1099,4 +1109,10 @@ Gamerun:
   Host: Multiplayer (Host)
   Guest: Multiplayer (Guest)
   Duration: 'Run Time: {0}'
-  LastPlayed: 'Last Played/ Saved: {0}'
+  LastPlayed: 'Last Played/Saved: {0}'
+  ReplaceWarning: 'This file has an active run. Starting a new run will overwrite
+    the following:'
+  OperationFailed: Unable to read or update current save. Previous save data retained.
+  SettlementPending: Multiplayer Save Data Error
+  SettlementConflict: Multiplayer Save Data Error
+  ReplaceDeferred: Replace save data after the first successful save in the new run.
