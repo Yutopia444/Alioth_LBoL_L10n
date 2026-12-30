@@ -50,6 +50,9 @@ Game:
   DreamCardOnly: 夢境カードのみ表示
   IllustratorOrder: イラストレーター順
   KickerPrefer: キッカーを優先
+  StartExtraTurn: 追加ターン開始
+  EndTurnDeclared: ターン終了
+  DownedEffectsInactive: プレイヤーが品詞状態である間は無効です。解除されると元に戻ります。
 Explain:
   Title: 説明
   RemiliaMeet: "1．同じコストのカードに置き換えられる。\n2．交換の際、カードのアップグレード状態は維持される。"
@@ -117,7 +120,7 @@ UI:
     PlayCard: カード使用
   GamepadSideCloseHint: '{0}で閉じる'
 MainMenu:
-  NewGame: 新規攻略
+  NewGame: 新規攻略（シングルプレイ）
   Licenses: ライセンス
   SelectProfile: セーブデータ切り替え
   RestoreGame: 攻略続行
@@ -158,6 +161,10 @@ MainMenu:
   - 魔法の人形遣い
   - 虹龍洞の採掘者
   - 見習い天狗記者
+  SinglePlayer: シングルプレイ
+  Multiplayer: マルチプレイ
+  ContinueMultiplayer: 攻略続行（マルチプレイ）
+  ProfileUnavailable: プロフィールの読み込みに失敗しました
 StartGame:
   DifficultyTitle: 難易度を選択
   SetSeed: シード値を設定
@@ -200,6 +207,8 @@ StartGame:
     この抽選結果はオプションと全く関係なく、新規攻略がスタートされた時点で既に決めており、同じ攻略で何度リロードしても抽選結果は変わりません。\n\n<color=#dd7473>私の手助けがいらないって？フッ！"
   JadeBoxSelectedCount: '{0}/{1}を選択'
   StoryModeNotReady: ストーリーモードはもうすぐ完成予定です
+  Random: ランダム
+  RandomDescription: アンロック済みのキャラクター1人と初期装備をランダムに選択します。マルチプレイの場合、そのまま準備画面に進みます。
 Museum:
   UpgradedFilter: アップ　グレード
   CardStyleTooltip: "イラストが複数種類あるカードが表示されます。\n各カードの詳細画面から表示するイラストを選択できます。"
@@ -237,6 +246,10 @@ Museum:
   Revealed: 収集済み
   UnRevealed: 未収集
   RevealDescription: "ゲーム中にカードを見かけた時点でそのカードは収集された扱いとなります。\n実際に選択、購入する必要はありません。"
+  Packs: 拡張パック
+  EnablePack: 拡張パックを有効にする
+  MultiplayerMode: マルチプレイ
+  UnpackedCards: 拡張パック以外のカード
 Setting:
   Resolution: 解像度
   Key: 操作
@@ -778,6 +791,14 @@ ErrorChat:
   NoCardByMama.Koishi: そのコストのカードは無いよ
   NoAbilityCardInHand.Cirno: 手札に能力カードが無い！
   CantFraud: そんな小細工で騙されると思ってるの？
+  NoUltimateSkill: スペルカードを持ってないわ
+  DollUnavailable: この人形は使えないわ
+  MultiplayerCardQueued: このカードはキューにもう入ってるわ
+  MultiplayerQueueFull: キューが一杯ね
+  MultiplayerInputWaiting: 手札の準備がまだみたいね
+  MultiplayerChoiceFirst: 選択を待たなきゃいけないみたいね
+  MultiplayerTurnExpired: ターンが終了したわ
+  MultiplayerCardChanged: このカードは使えないわ
 Cards:
   Show: カーソルを合わせるか、{Gamepad:select true='Xボタン' false='右クリック'}で詳細を表示します。
   Remove: 'デッキからカード{0}枚を捨てる'
@@ -965,3 +986,109 @@ SelectCard:
 Mod:
   PlayingMod: Modを使用中
   ModList: 有効なMod一覧
+Gamerun:
+  Back: 戻る
+  Guest: マルチプレイ（クライアント）
+  UnknownTime: 未知
+  OperationFailed: 現在のセーブデータの読み込み、更新に失敗しました。既存のデータは保持されています。
+  SettlementPending: マルチプレイのセーブエラー
+  Single: シングルプレイ
+  Host: マルチプレイ（ホスト）
+  LastPlayed: 最新のプレイ/セーブ:{0}
+  Duration: プレイ時間:{0}
+  Puzzles: 難題:{0}
+  Jades: 玉匣:{0}
+  None: 無し
+  ReplaceWarning: 進行中のゲームが存在します。新しいゲームを開始すると、次のセーブが上書きされます：
+  ReplaceDeferred: 新しいゲームでセーブに成功した時、データが上書きされます。
+  SettlementConflict: マルチプレイのセーブエラー
+Lobby:
+  JoinHostNewer: 接続に失敗しました。ゲームの更新が必要です。
+  JoinBuildMismatch: ゲームのバージョンが一致しません。
+  TurboMode: 高速モードx{0}
+  FriendsEmpty: フレンドが開いている部屋が存在しません。
+  FriendsRefreshing: フレンドの部屋を更新中……
+  ConfigurationFailed: 設定を適用できません。現在の部屋の状態を確認してください。
+  Ended: この部屋は解散しました。メニューから別の部屋に参加・作成して下さい。
+  JoinFailedPlayer: '{0}が参加できません'
+  JoinGuestNewer: 接続に失敗しました。ホストがゲームを更新する必要があります。
+  JoinPlayerOlder: 相手が古いバージョンを使用しています。
+  JoinPlayerNewer: 相手が新しいバージョンを使用しています。
+  JoinModMismatch: 使用しているModがホストと一致しません。
+  JoinTimeout: 接続がタイムアウトしました。
+  JoinMissingMods: Modが不足しています
+  JoinExtraMods: Modが過剰です
+  JoinModVersions: ホストとModのバージョンが異なります
+  JoinMoreMods: 追加のMod:{0}
+  TurboModeHint: マルチプレイではゲーム速度を2倍以上にすることを推奨します。
+  FriendsUnavailable: このプラットフォームではフレンドリストを使用できません。
+  FriendsFailed: フレンドリストの読み込みに失敗しました。更新後に再度実行してください。
+  RefreshFriends: 更新
+  FriendAvailable: 参加する
+  FriendFull: 満室
+  FriendInGame: プレイ中
+  FriendUnavailable: 無効
+  FriendIncompatible: バージョン不一致
+  CreateGame: 部屋を作成
+  JoinGame: 参加する
+  Start: ゲーム開始
+  StartFailed: ゲームを開始できません。
+  Failed: ゲームを開始できません。接続を再確認してください。
+  Ready: 準備完了
+  Unready: 準備解除
+  EmptySeat: 空き
+  Connecting: 接続中……
+  ReturnToMenu: メインメニューに戻ってから部屋に参加して下さい。
+MultiplayerUi:
+  Connection:
+    HostWaiting: ホストの応答待ち中……
+    ReturningToMenu: '{0}との接続が切断されました。メインメニューに戻ります。'
+    Divergence: 戦闘の同期不一致が検出されました。
+    PlayerId: プレイヤーのID:{0}
+    Network: "レイテンシー:{0}\nパケットロス:{1}%"
+    Reconnecting: 再接続中……
+    Teammate: 仲間
+  Interruption:
+    PeerFault: 他のプレイヤーのゲーム進行に異常が発生し、接続が切断されました。
+    SteamRoute: Steamとの接続を確立または維持できません。ネットワーク環境を確認してから、もう一度お試しください。
+    ConnectionLost: 他のプレイヤーとの接続が切断されました。
+    CombatDiverged: 各端末の戦闘が同期していないため、ゲームを中断しました。部屋に再入室してパーティーを再結成して下さい。
+    PeerClosed: 他のプレイヤーの接続が切断されました。
+    SteamTimeout: Steamとの接続がタイムアウトしました。
+    SteamOffline: Steamと接続できません。Steamの状態を確認して下さい。
+    SteamHandshake: Steamの認証に失敗しました。Steamにログインして再度試して下さい。
+    Title: 接続エラー
+    MemberLeft: 他のプレイヤーが部屋から退出、または切断されました。
+    HostLeft: ホストが部屋から退出、または切断されました。
+    TimedOut: 接続がタイムアウトしました。
+    InvalidData: データ検証に失敗しました。
+    Unexpected: 予期せぬエラーが発生しました。接続を解除します。
+  Lobby:
+    UnsupportedSize: 部屋は2~4人のみ対応しています。
+  Save:
+    Failed: マルチプレイのセーブに失敗しました。前回のセーブデータは保持されています。セーブを再試行しますか？
+    ResultFailed: セーブに失敗しました。前回のセーブデータは保持されています。ストレージ容量を再確認して下さい。
+    RetryHint: 決定した場合、以降のセーブ時にセーブを再試行します。キャンセルした場合、前回のセーブデータをそのまま保持します。
+  Station:
+    CareTarget: '{0}：{1}/{2}ライフ。{3}回復。'
+    Option: オプション{0}
+    ShopItem: '{0}—資金力{1}'
+    ShopSoldOut: '{0}—資金力{1}（売り切れ）'
+    UpgradeCard: アップグレード:{0}—資金力{1}
+    RemoveCard: カード削除:{0}—資金力{1}
+    FinishShopping: 買い物を終了
+    PaidCardService: '{0}:{1}—資金力{2}'
+    CarePrompt: 回復する仲間を選択
+  CharacterDeck: '{0}のデッキ'
+  ReadOnly: 仲間の状態を確認中
+  LabelValue: '{0}：{1}'
+  Rewards:
+    Waiting: 受け取り完了/仲間の選択を待機中
+    ChooseExhibit: 展示品を選択して下さい
+    ConfirmStage: 次の章に進む
+    CancelStage: キャンセル
+    RemoveCard: 削除:{0}
+    SkipOne: 報酬をスキップ
+  Status:
+    Duration: （ラウンド{0}）
+    Inactive: （無効）
