@@ -45,7 +45,7 @@ UI:
 MainMenu:
   Setting: Настройки
   LifeData: Статистика
-  NewGame: Новый поход
+  NewGame: Новый поход (Один игрок)
   AbandonGame: Отменить поход
   Database: Дополнительно
   Characters: Персонажи
@@ -84,6 +84,10 @@ MainMenu:
   - Посланник-небожитель
   - Грабитель Пещеры Дракона
   - Репортёр-стажёр тэнгу
+  SinglePlayer: Один игрок
+  Multiplayer: Мультиплеер
+  ContinueMultiplayer: Продолжить поход (Мультиплеер)
+  ProfileUnavailable: Не получилось загрузить профиль.
 Game:
   Difficulty: Сложность
   Deck: Колода
@@ -143,6 +147,10 @@ Game:
   OtherCards: Иные карты 
   IllustratorOrder: Художник
   KickerPrefer: Повышение приоритета
+  StartExtraTurn: Начать Доп. Ход
+  EndTurnDeclared: Ход заканчивается
+  DownedEffectsInactive: Эффекты не работают, так как этот игрок в отключке. Воскрешение
+    персонажа позволит восстановить эффекты.
 StartGame:
   StartMoney: Деньги
   StartHp: Запас здоровья
@@ -194,6 +202,9 @@ StartGame:
   NotShowRandomResultTitle: Судьба неизвестна
   JadeBoxSelectedCount: Выбрано {0}/{1}
   StoryModeNotReady: Сюжетный режим находится в стадии доработки.
+  Random: Случайный выбор
+  RandomDescription: Выбрать случайного персонажа и его вариацию. В мультиплеере перенесёт
+    вас на экран готовности.
 Museum:
   Rarity: Редкость
   ManaCost: Цена маны
@@ -236,6 +247,10 @@ Museum:
   UnRevealed: Невиданные
   RevealDescription: "Достаточно увидеть карту, чтобы она добавилась в \"Увиденные\"\
     .\nНе важно, была ли она не выбрана в награду или не куплена."
+  Packs: Бустеры
+  EnablePack: Разрешить бустер
+  MultiplayerMode: Мультиплеер
+  UnpackedCards: Карты не входят в бустер
 Setting:
   Main: Основные
   Preference: Игра
@@ -620,7 +635,7 @@ Cards:
   RemoveDialog: Удалить эту карту?
   TransformTips: Выберите карту для изменения
   NotInPool: Не входит в пул |карт в награду|
-  PackName: Набор
+  PackName: Бустеры
   PackDisabledSuffix: (Отключено)
   PackSwitchDescription: "Может быть включен только для следующего похода.\nНе повлияет\
     \ на текущий активный поход.\n\nКаждый набор может включать одну или несколько\
@@ -631,7 +646,7 @@ Cards:
   PackEnabledSuffix: (Включено)
   PackEnabled: Включено
   PackDisabled: Отключено
-  PackTitle: Включенные наборы
+  PackTitle: Включённые бустеры
   PackSwitchTitle: Переключить набор.
 ManaSelect:
   Title: Выберите тип маны
@@ -658,6 +673,14 @@ ErrorChat:
   Tired: Я так устала...
   LowMagic: У этой Куклы недостаточно Магии.
   CantFraud: Эти дешёвые уловки со мной не пройдут.
+  MultiplayerQueueFull: Моя очередь заполнена.
+  MultiplayerInputWaiting: Мне нужно подождать готовность руки.
+  MultiplayerChoiceFirst: Мне нужно дождаться решения союзника.
+  MultiplayerTurnExpired: Мой раунд закончен.
+  MultiplayerCardChanged: Выбранная карта уже изменилась.
+  NoUltimateSkill: У меня нет Спелл-карты.
+  DollUnavailable: Эта кукла недоступна.
+  MultiplayerCardQueued: Карта уже находится в очереди розыгрыша.
 Shop:
   Chats:
   - 'Пожалуйста, подходите~'
@@ -958,3 +981,117 @@ SelectCard:
 Mod:
   PlayingMod: Игровая модификация
   ModList: Лист модификаций
+Gamerun:
+  Back: Назад
+  Host: Мультиплеер (Хост)
+  Guest: Мультиплеер (Гость)
+  Duration: 'Длительность похода: {0}'
+  Puzzles: 'Задания: {0}'
+  Jades: 'Шкатулка: {0}'
+  UnknownTime: Неизвестно
+  OperationFailed: Невозможно прочитать или обновить текущее сохранение. Откат к предыдущему
+    файлу.
+  SettlementPending: Ошибка сохранения мультиплеера
+  Single: Один игрок
+  LastPlayed: 'Последняя Сыгранная/Сохранённая: {0}'
+  None: Нет
+  ReplaceWarning: 'У вас имеется активный поход. Начало нового перепишет следующий
+    прогресс:'
+  ReplaceDeferred: Перезаписывать сохранение после первого успешного сохранения в
+    новом походе.
+  SettlementConflict: Ошибка сохранения мультиплеера
+Lobby:
+  JoinFailedPlayer: '{0} не смог(ла) присоединиться.'
+  JoinPlayerOlder: Игрок использует более раннюю версию игры.
+  JoinPlayerNewer: Игрок использует более позднюю версию игры.
+  JoinBuildMismatch: Версии игры у игроков отличаются.
+  JoinTimeout: Время ожидания истекло.
+  JoinMissingMods: Недостающие моды
+  JoinMoreMods: 'Дополнительные моды: {0}'
+  FriendsEmpty: Нет активных комнат.
+  FriendsUnavailable: Лист друзей на этой платформе пока не доступен.
+  RefreshFriends: Обновить
+  FriendFull: Комната заполнена
+  FriendUnavailable: Недоступно
+  FriendIncompatible: Несовместимая версия
+  CreateGame: Новая комната
+  JoinGame: Присоединиться
+  StartFailed: Не получилось начать поход.
+  Ready: Готово!
+  EmptySeat: Пусто
+  JoinHostNewer: Соединение прервано. Пожалуйста, обновите игру до последней версии.
+  JoinGuestNewer: Соединение прервано. Пожалуйста, попросите хоста обновить игру.
+  JoinModMismatch: Игроки используют разные модификации.
+  JoinExtraMods: Излишние моды
+  JoinModVersions: Отличная версия (Локаль -> Хост)
+  TurboMode: Турбо-режим {0}x
+  TurboModeHint: Для мультиплеера рекомендуется скорость 2x или выше.
+  FriendsFailed: Невозможно загрузить лист друзей. Пожалуйста, обновите страницу.
+  FriendsRefreshing: Обновление…
+  FriendAvailable: Присоединиться
+  FriendInGame: В игре
+  ConfigurationFailed: Эти настройки неприменимы. Проверьте статус комнаты.
+  Start: Начать поход
+  Failed: Не получилось начать поход. Пожалуйста, проверьте своё онлайн-соединение
+    и попробуйте снова.
+  Unready: Не готово
+  Ended: Комната заполнена. Вернитесь в меню, чтобы создать или поменять комнату.
+  Connecting: Соединение…
+  ReturnToMenu: Пожалуйста, вернитесь в главное меню, а затем выберите комнату.
+MultiplayerUi:
+  Connection:
+    PlayerId: 'ID Игрока: {0}'
+    Reconnecting: Пересоединение...
+    HostWaiting: Ожидание ответа от хоста...
+    Teammate: Союзник
+    Network: "Задержка: {0}\nПотеря пакетов: {1}"
+    ReturningToMenu: '{0} в оффлайне. Возвращение в меню...'
+    Divergence: Состояние битвы рассинхронизировано.
+  Interruption:
+    PeerFault: Игрок испытал проблемы и был отключён.
+    SteamTimeout: Время соединения Steam истекло.
+    SteamRoute: Не удалось подключиться к Steam. Проверьте своё соединение и попробуйте
+      снова.
+    Title: Ошибка соединения
+    HostLeft: Хост покинул комнату.
+    TimedOut: Время ожидания истекло.
+    InvalidData: Не удалось сверить данные.
+    Unexpected: Непредвиденная ошибка. Сессия завершается.
+    CombatDiverged: Сессия приостановлена, так как состояние битвы было рассинхронизировано.
+      Перезапустите сохранение и вернитесь в комнату.
+    PeerClosed: Игрок отключился.
+    SteamOffline: Невозможно подключиться к Steam. Проверьте его состояние.
+    SteamHandshake: Ошибка соединения со Steam. Зайдите в аккаунт и попробуйте снова.
+    MemberLeft: Игрок покинул комнату.
+    ConnectionLost: Произошло отключение от комнаты.
+  ReadOnly: Просмотр союзника...
+  LabelValue: '{0}: {1}'
+  Rewards:
+    Waiting: Награда получена! Ожидание других игроков...
+    ChooseExhibit: Выберите Экспонат
+    ConfirmStage: В следующий акт
+    RemoveCard: 'Убрать: {0}'
+    SkipOne: Пропуск награды
+    CancelStage: Отмена
+  Save:
+    ResultFailed: Не удалось сохранить результаты. Откат к прошлому сохранения. Проверьте
+      место на диске и повторите попытку.
+    Failed: Не удалось сохраниться. Откат к прошлому файлу. Повторить попытку?
+    RetryHint: Игра попытается сохраниться ещё раз при первой возможности. Иначе будет
+      использован прошлый файл сохранения.
+  Station:
+    Option: Выбор {0}
+    ShopItem: '{0} ~ {1} Денег'
+    ShopSoldOut: '{0} ~ {1} Денег (Продано)'
+    UpgradeCard: 'Улучшить: {0} ~ {1} Денег'
+    FinishShopping: Торговля завершена
+    CarePrompt: Выберите союзника для лечения.
+    RemoveCard: 'Удалить: {0} ~ {1} Денег'
+    PaidCardService: '{0}: {1} ~ {2} Денег'
+    CareTarget: '{0}: {1}/{2} Здоровья. Получит {3} Здоровья при лечении.'
+  CharacterDeck: '{0}: Колода'
+  Lobby:
+    UnsupportedSize: Комнаты поддерживают от 2 до 4 игроков.
+  Status:
+    Duration: (Раунд {0})
+    Inactive: (Неактивен)
