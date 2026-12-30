@@ -63,6 +63,9 @@ Game:
   OtherCards: 其它卡牌 
   IllustratorOrder: 插畫師順序
   KickerPrefer: 優先增幅
+  StartExtraTurn: 開始額外回合
+  EndTurnDeclared: 已宣告結束
+  DownedEffectsInactive: 瀕死期間失效，解除瀕死後恢復。
 Explain:
   Title: 說明
   RollCard: |-
@@ -130,7 +133,7 @@ UI:
     PlayCard: 打出
   GamepadSideCloseHint: 按下{0}關閉
 MainMenu:
-  NewGame: 新遊戲
+  NewGame: 新單人遊戲
   RestoreGame: 繼續遊戲
   AbandonGame: 放棄遊戲
   Setting: 設定
@@ -172,6 +175,10 @@ MainMenu:
   - 魔法人形使
   - 虹龍洞尋寶者
   - 見習天狗記者
+  SinglePlayer: 單人遊戲
+  Multiplayer: 多人遊戲
+  ContinueMultiplayer: 繼續多人遊戲
+  ProfileUnavailable: 檔案讀取失敗
 StartGame:
   CharacterUnset: 請選擇主角
   DifficultyTitle: 請選擇遊戲難度
@@ -234,6 +241,8 @@ StartGame:
     <color=#dd7473>不需要我的幫助嗎，哼！
 
   StoryModeNotReady: 故事模式很快就會完成了
+  Random: 隨機
+  RandomDescription: 隨機選擇一名已解鎖的角色和初始配置。多人模式下直接準備。
 Museum:
   UpgradedFilter: 升級
   CardStyleFilter: 異畫
@@ -275,6 +284,10 @@ Museum:
   Revealed: 已收錄
   UnRevealed: 未收錄
   RevealDescription: "只要遊戲流程中見到某張卡牌時，就會將它收錄。\n不需要選擇它或購買它。"
+  Packs: 卡包
+  EnablePack: 啟用卡包
+  UnpackedCards: 不屬於任何卡包的卡牌
+  MultiplayerMode: 多人模式
 Lifetime:
   Title: 生涯資料
   HighestBp: 最高得點<sprite="Point" name="Point">
@@ -597,6 +610,14 @@ ErrorChat:
   Tired: 我十分疲累
   LowMagic: 人偶的魔力值不足
   CantFraud: 這種小花招可騙不了我
+  MultiplayerCardChanged: 這張牌現在打不出去了。
+  NoUltimateSkill: 我沒有符卡。
+  DollUnavailable: 這個人偶已經不能用了。
+  MultiplayerCardQueued: 這張牌已經排進隊列了。
+  MultiplayerQueueFull: 我的出牌隊列滿了。
+  MultiplayerInputWaiting: 等手牌準備好再出牌。
+  MultiplayerChoiceFirst: 先完成這次選擇。
+  MultiplayerTurnExpired: 這個回合已經結束了。
 Debut:
   EirinChats:
   - 別摸魚了，{0}
@@ -1020,3 +1041,109 @@ SelectCard:
 Mod:
   PlayingMod: 正在遊玩 Mod
   ModList: 啟用的 Mod 列表
+Lobby:
+  JoinModMismatch: 聯機 Mod 與房主不一致。
+  FriendsEmpty: 沒有在好友列表中載入到活躍房間。
+  FriendsRefreshing: 正在刷新好友房間……
+  RefreshFriends: 刷新
+  Ready: 準備
+  JoinFailedPlayer: '{0}未能加入'
+  JoinHostNewer: 連線失敗：請更新遊戲
+  JoinGuestNewer: 連線失敗：請房主更新遊戲
+  JoinPlayerOlder: 對方的遊戲版本較舊。
+  JoinPlayerNewer: 對方的遊戲版本較新。
+  JoinBuildMismatch: 遊戲版本或配置不一致。
+  JoinTimeout: 連線逾時。
+  JoinMissingMods: 本機缺少
+  JoinExtraMods: 本機多出
+  JoinModVersions: 版本差異（本機 → 房主）
+  JoinMoreMods: 另有{0}項
+  TurboMode: 高速模式x{0}
+  TurboModeHint: 建議在多人遊戲中使用超過一倍速的遊戲速度。
+  FriendsUnavailable: 目前平台不支援好友列表。
+  FriendsFailed: 好友列表載入失敗，請刷新重試。
+  FriendAvailable: 加入遊戲
+  FriendFull: 房間已滿
+  FriendInGame: 遊戲中
+  FriendUnavailable: 暫不可用
+  FriendIncompatible: 版本不相容
+  ConfigurationFailed: 無法套用對局設定，請檢查目前大廳狀態。
+  CreateGame: 建立遊戲
+  JoinGame: 加入遊戲
+  Start: 開始遊戲
+  StartFailed: 無法開始多人遊戲。
+  Failed: 無法開啟多人遊戲大廳，請檢查平台連線後重試。
+  Unready: 取消準備
+  EmptySeat: 空位
+  Ended: 此大廳已結束，請返回主選單建立或加入其他大廳。
+  Connecting: 正在連線至大廳……
+  ReturnToMenu: 請先返回主選單，再加入多人遊戲大廳。
+MultiplayerUi:
+  Connection:
+    PlayerId: 玩家 ID：{0}
+    Network: "網路延遲：{0}\n封包遺失率：{1}"
+    Reconnecting: 嘗試重新連線中
+    Divergence: 偵測到戰鬥同步不一致。
+    HostWaiting: 房主暫時無回應，正在等待連線恢復。
+    ReturningToMenu: '{0}已斷線，正在返回主選單。'
+    Teammate: 隊友
+  Interruption:
+    MemberLeft: 大廳成員已離開或失去連線。
+    HostLeft: 房主已離開大廳或失去連線。
+    InvalidData: 聯機資料驗證失敗。
+    CombatDiverged: 各端戰鬥狀態不一致，對局已停止。請從存檔重新組隊。
+    PeerClosed: 對方的遊戲已關閉聯機連線。
+    PeerFault: 對方的遊戲回報異常並關閉了連線。
+    SteamTimeout: Steam 聯機連線逾時。
+    SteamOffline: 無法連線至 Steam。請檢查 Steam 線上狀態。
+    SteamRoute: Steam 無法建立或維持聯機線路。請檢查網路後重試。
+    SteamHandshake: Steam 連線驗證失敗，請重新登入 Steam 後重試。
+    Title: 連線中斷
+    ConnectionLost: 與其他玩家的連線已中斷。
+    TimedOut: 等待聯機回應逾時。
+    Unexpected: 遊戲執行時發生異常，無法繼續目前的連線。
+  CharacterDeck: '{0}· 牌庫'
+  Rewards:
+    Waiting: 已結束領取 · 等待隊友
+    ChooseExhibit: 選擇領取展品
+    ConfirmStage: 確認進入下一幕
+    CancelStage: 撤回前進確認
+    RemoveCard: 移除：{0}
+    SkipOne: 跳過這項獎勵
+  Save:
+    Failed: 多人存檔儲存失敗，上一份存檔已保留。是否重試儲存？
+    RetryHint: 確認後將在目前對局可儲存時重試；取消則繼續保留上一份存檔。
+    ResultFailed: 結果儲存失敗，已保留本次結算。請檢查儲存空間後重試。
+  Station:
+    Option: 選項{0}
+    ShopItem: '{0}— {1} 金錢'
+    ShopSoldOut: '{0}— {1} 金錢（已售罄）'
+    FinishShopping: 結束購物
+    CareTarget: '{0}：{1}/{2} 生命。回復 {3} 點生命（受治療效果影響）。'
+    PaidCardService: '{0}：{1} — {2} 金錢'
+    CarePrompt: 選擇照護的隊友
+    UpgradeCard: 升級：{0}— {1} 金錢
+    RemoveCard: 移除：{0}— {1} 金錢
+  ReadOnly: 正在查看其他玩家
+  LabelValue: '{0}：{1}'
+  Lobby:
+    UnsupportedSize: 目前遊戲僅支援 2–4 人，對戰人數不正確。
+  Status:
+    Duration: （{0}回合）
+    Inactive: （失效）
+Gamerun:
+  Back: 返回
+  Single: 單人模式
+  Host: 多人模式主機
+  Guest: 多人模式客機
+  LastPlayed: 最近遊玩／存檔：{0}
+  Duration: 遊戲時間：{0}
+  Puzzles: 難題：{0}
+  Jades: 玉匣：{0}
+  None: 無
+  UnknownTime: 未知
+  ReplaceWarning: 此模式已有遊戲進度，開始另一局將替換以下存檔：
+  OperationFailed: 無法讀取或更新此遊戲存檔，現有存檔已保留。
+  ReplaceDeferred: 新遊戲首次成功儲存後替換此存檔。
+  SettlementPending: 多人存檔異常
+  SettlementConflict: 多人存檔異常
