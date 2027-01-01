@@ -164,7 +164,7 @@ MainMenu:
   PlayedTime: Spielzeit
   DeleteNo: Abbrechen
   RestoreGame: Durchlauf Fortsetzen
-  NewGame: Neuer Durchlauf
+  NewGame: Neuer Durchlauf (Einzelspieler)
   InputName: Profilname Eingeben
   EmptyProfile: Leeres Profil
   Credits: Mitwirkende
@@ -187,6 +187,9 @@ MainMenu:
   - Alice
   - Momoyo
   - Hatate
+  SinglePlayer: Einzelspieler
+  Multiplayer: Mehrspieler
+  ContinueMultiplayer: Durchlauf Fortsetzen (Mehrspieler)
 Setting:
   Language: Sprache
   AudioMaster: Gesamtlautstärke
@@ -485,6 +488,9 @@ StartGame:
     \ zur Veröffentlichung weiterer Updates."
   LockPuzzle: Verfügbar ab Untersuchungsstufe {0}.
   StoryModeNotReady: Der Story-Modus erscheint demnächst.
+  Random: Zufällige Auswahl
+  RandomDescription: Wählt zufällig einen Charakter und eine Startbibliothek aus.
+    Springt im Mehrspieler-Modus direkt auf den Status "Bereit".
 Museum:
   Hidden: Versteckt
   AllCards: Alle Karten
@@ -530,6 +536,7 @@ Museum:
     \ werden soll."
   HiddenDescription: Die Details dieser Errungenschaft werden erst nach der Freischaltung
     angezeigt.
+  MultiplayerMode: Mehrspieler
 Lifetime:
   Win: Gelöste Vorfälle
   Perfect: Perfekt Gelöste Vorfälle
@@ -978,3 +985,49 @@ ManaSelect:
 Mod:
   PlayingMod: Mit Mods spielen
   ModList: Liste aller Mods
+Gamerun:
+  Jades: 'Jadebox: {0}'
+  Back: Zurück
+  Single: Einzelspieler
+  Host: Mehrspieler (Host)
+  Guest: Mehrspieler (Gast)
+  Puzzles: 'Anfragen: {0}'
+  UnknownTime: Unbekannt
+Lobby:
+  JoinGuestNewer: Verbindung fehlgeschlagen. Informiere den Host darüber, die Version
+    des Spiels zu aktualisieren.
+  FriendAvailable: Spiel beitreten
+  JoinFailedPlayer: '{0} konnte nicht beitreten'
+  JoinHostNewer: Verbindung fehlgeschlagen. Bitte aktualisiere das Spiel auf die neueste
+    Version.
+  JoinPlayerNewer: Dieser Spieler verwendet eine neuere Version des Spiels.
+  JoinPlayerOlder: Dieser Spieler verwendet eine ältere Version des Spiels.
+  JoinMissingMods: Fehlende Mods
+  JoinMoreMods: 'Zusätzliche Mods: {0}'
+  RefreshFriends: Aktualisieren
+  FriendUnavailable: Nicht verfügbar
+  Start: Spiel starten
+  StartFailed: Spiel konnte nicht gestartet werden.
+  Failed: Spiel konnte nicht gestartet werden. Bitte prüfe die Verbindung und versuche
+    es erneut.
+  Ready: Bereit!
+  EmptySeat: Frei
+MultiplayerUi:
+  Interruption:
+    ConnectionLost: Die Verbindung zur Lobby wurde unterbrochen.
+    MemberLeft: Ein Spieler hat die Lobby verlassen.
+    HostLeft: Der Host hat die Lobby verlassen.
+    Unexpected: Ein unerwarteter Fehler ist aufgetreten, die Sitzung wird beendet.
+  Rewards:
+    ChooseExhibit: Wähle ein Ausstellungsstück
+    Waiting: Belohnung erhalten! Warte auf Mitspieler …
+  CharacterDeck: Bibliothek von {0}
+  LabelValue: '{0}: {1}'
+  ReadOnly: Untersucht einen Mitspieler …
+  Status:
+    Inactive: (Inaktiv)
+    Duration: (Runde {0})
+  Station:
+    Option: Option {0}
+    FinishShopping: Einkauf beenden
+    CarePrompt: Wähle einen Verbündeten für die Heilung aus.
