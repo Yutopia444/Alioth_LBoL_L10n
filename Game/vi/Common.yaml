@@ -55,6 +55,10 @@ Game:
   OtherCards: Thẻ khác 
   IllustratorOrder: Theo Họa Sĩ
   KickerPrefer: Ưu Tiên Chi Trả Mana Phụ Trội
+  EndTurnDeclared: Kết Thúc Lượt
+  StartExtraTurn: Lượt Phụ Bắt Đầu
+  DownedEffectsInactive: Hiệu ứng bị vô hiệu do người chơi bị hạ, hiệu lực trở lại
+    khi họ được hồi sinh.
 Explain:
   RollCard: "|Tìm thẻ thông qua Thẻ Thưởng|\n\nBạn chỉ có thể tìm thấy một lá khi\
     \ nó đáp ứng đủ các điều kiện sau:\n1. Kho mana của bạn đủ để chi trả cho nó.\n\
@@ -144,6 +148,9 @@ StartGame:
     \ ngẫu nhiên được bảo toàn và sẽ không thay đổi sau khi bắt đầu lại.\n\n<color=#dd7473>Ohohoho!\
     \ Thấy sức mạnh của ta thế nào!"
   StoryModeNotReady: Chế độ cốt truyện sẽ sớm được hoàn thiện
+  Random: Chọn Ngẫu Nhiên
+  RandomDescription: Chọn ngẫu nhiên nhân vật và trang bị. Sẵn sàng ngay lập tức trong
+    chế độ chơi đội.
 UI:
   Yes: Có
   No: Không
@@ -189,7 +196,7 @@ UI:
     PlayCard: Chơi
   GamepadSideCloseHint: Nhấn {0} để đóng
 MainMenu:
-  NewGame: Lượt Chạy Mới
+  NewGame: Lượt Chạy Mới (Chơi Đơn)
   RestoreGame: Tiếp Tục
   AbandonGame: Bỏ Lượt Chạy
   Setting: Cài Đặt
@@ -230,6 +237,10 @@ MainMenu:
   - Pháp Sư Khiển Rối
   - Tầm Bảo Long Động
   - Phóng Viên Thiên Cẩu
+  Multiplayer: Chơi Đội
+  ProfileUnavailable: Không đọc được hồ sơ
+  SinglePlayer: Chơi Đơn
+  ContinueMultiplayer: Tiếp Tục (Chơi Đội)
 Museum:
   UpgradedFilter: Nâng Cấp
   CardStyleTooltip: "Chỉ những thẻ có nhiều thiết kế sẽ được hiển thị ở đây.\nChọn\
@@ -270,6 +281,10 @@ Museum:
   UnRevealed: Chưa Gặp
   RevealDescription: Nhìn thấy một lá trong một lượt chạy sẽ được tính là đã gặp,
     không cần thiết phải chọn hoặc mua nó.
+  EnablePack: Kích Hoạt Gói
+  MultiplayerMode: Chế Độ Chơi Đội
+  Packs: Gói Bài
+  UnpackedCards: Lá bài không thuộc Gói Bài nào
 Setting:
   Main: Chung
   ResetDefault: Mặc Định
@@ -600,6 +615,14 @@ ErrorChat:
   Tired: Mình kiệt sức mất rồi.
   LowMagic: Ma Lực của Con Rối này không đủ
   CantFraud: Mấy trò rẻ tiền đó không lừa được tôi đâu
+  NoUltimateSkill: Tôi không sở hữu Bài Phép nào.
+  DollUnavailable: Con Rối này không dùng được.
+  MultiplayerQueueFull: Hàng chờ bài đầy rồi.
+  MultiplayerInputWaiting: Tôi cần đợi cho đến khi bài trên tay sẵn sàng.
+  MultiplayerChoiceFirst: Chờ đồng đội chọn trước đã.
+  MultiplayerTurnExpired: Vòng này kết thúc rồi.
+  MultiplayerCardQueued: Lá vốn đã trong hàng chờ rồi.
+  MultiplayerCardChanged: Lá bài đó đã thay đổi rồi.
 Debut:
   EirinChats:
   - Đừng có đứng chơi như thế, {0}
@@ -953,3 +976,115 @@ SelectCard:
 Mod:
   PlayingMod: Chơi với Mod
   ModList: Danh sách Mod đã kích hoạt
+Gamerun:
+  Host: Chơi Đội (Chủ Phòng)
+  LastPlayed: 'Đã Chơi/Lưu Gần Đây: {0}'
+  Duration: 'Độ dài lượt chạy: {0}'
+  Puzzles: 'Nan Đề: {0}'
+  None: N/A
+  UnknownTime: Không Rõ
+  OperationFailed: Không thể đọc hoặc cập nhật tệp lưu, dữ liệu lưu hiện tại được
+    giữ nguyên.
+  SettlementPending: Lỗi Lưu Dữ Liệu Chơi Đội
+  SettlementConflict: Lỗi Lưu Dữ Liệu Chơi Đội
+  Back: Quay Lại
+  Single: Chơi Đơn
+  Guest: Chơi Đội (Khách)
+  Jades: 'Tráp Ngọc: {0}'
+  ReplaceWarning: 'Hồ sơ này đang có một lượt chạy diễn ra, bắt đầu một lượt mới sẽ
+    ghi đè:'
+  ReplaceDeferred: Thay thế tệp lưu sau lần lưu thành công đầu tiên trong lượt chạy.
+Lobby:
+  JoinFailedPlayer: '{0} gia nhập thất bại'
+  JoinGuestNewer: 'Kết nối thất bại: Chủ phòng cần cập nhật phiên bản mới'
+  JoinPlayerNewer: Người chơi đang sở hữu phiên bản mới hơn
+  JoinBuildMismatch: Phiên bản hoặc cấu hình giữa đội có sự khác biệt
+  JoinModMismatch: Đội đang sử dụng mod khác nhau.
+  JoinTimeout: Hết thời gian chờ
+  JoinMissingMods: Thiếu mod
+  JoinMoreMods: 'Mod dư: {0}'
+  TurboMode: Chế Độ Tăng Tốc x{0}
+  FriendsEmpty: Không có phòng nào hoạt động.
+  FriendsUnavailable: Nền tảng hiện tại không hỗ trợ danh sách bạn bè.
+  RefreshFriends: Làm Mới
+  FriendAvailable: Tham Gia
+  FriendFull: Phòng Đã Đầy
+  FriendUnavailable: Không Khả Dụng
+  ConfigurationFailed: Cài đặt thất bại, kiểm tra lại trạng thái phòng.
+  CreateGame: Tạo Phòng
+  Start: Bắt Đầu
+  StartFailed: Bắt đầu chơi đội thất bại.
+  Ready: Sẵn Sàng
+  Unready: Chưa Sẵn Sàng
+  EmptySeat: Trống
+  Connecting: Đang kết nối…
+  JoinHostNewer: 'Kết nối thất bại: Hãy cập nhật trò chơi lên phiên bản mới nhất'
+  JoinPlayerOlder: Người chơi đang sở hữu phiên bản cũ hơn
+  JoinExtraMods: Thừa mod
+  JoinModVersions: Phiên bản mod khác chủ phòng
+  TurboModeHint: Khuyến nghị cài đặt tốc độ cao hơn x2 khi Chơi Đội.
+  FriendsFailed: Không tải được danh sách, vui lòng thử lại.
+  FriendsRefreshing: Đang làm mới danh sách…
+  FriendInGame: Trong Trận
+  FriendIncompatible: Phiên Bản Không Tương Thích
+  JoinGame: Vào Phòng
+  Failed: Mở phòng thất bại, hãy kiểm tra lại kết nối.
+  Ended: Phòng này đã đóng, vui lòng trở lại sảnh hoặc tạo phòng mới.
+  ReturnToMenu: Vui lòng quay lại menu chính, rồi tham gia vào sảnh.
+MultiplayerUi:
+  Connection:
+    PlayerId: 'ID Người Chơi: {0}'
+    Reconnecting: Đang kết nối lại...
+    HostWaiting: Đang chờ chủ phòng phản hồi...
+    ReturningToMenu: '{0} đã mất kết nối, quay lại menu...'
+    Teammate: Đồng Đội
+    Divergence: Trạng thái trận không nhất quán.
+    Network: "Độ Trễ: {0}\nRớt Gói Tin: {1}"
+  Interruption:
+    PeerClosed: Một người chơi đã ngắt kết nối.
+    SteamTimeout: Hết thời gian chờ kết nối đến Steam.
+    SteamHandshake: Xác thực kết nối Steam thất bại, vui lòng đăng nhập Steam rồi
+      thử lại.
+    Title: Kết Nối Gián Đoạn
+    HostLeft: Chủ phòng đã rời khỏi phòng.
+    TimedOut: Hết thời gian chờ.
+    Unexpected: Trò chơi gặp lỗi và không thể tiếp tục.
+    CombatDiverged: Trận bị ngừng do trạng thái trận của đội không nhất quán, hãy
+      lập đội lại từ điểm được lưu.
+    PeerFault: Một người chơi ngắt kết nối do lỗi.
+    SteamOffline: Không thể kết nối tới Steam, vui lòng kiểm tra lại trạng thái Steam.
+    SteamRoute: Không thể duy trì kết nối tới Steam, vui lòng kiểm tra lại.
+    MemberLeft: Một thành viên đã rời khỏi phòng.
+    ConnectionLost: Kết nối tới phòng đã bị gián đoạn.
+    InvalidData: Xác minh dữ liệu thất bại.
+  CharacterDeck: Thư Viện của {0}
+  ReadOnly: Đang quan sát một đồng đội...
+  LabelValue: '{0}: {1}'
+  Rewards:
+    Waiting: Đã nhận phần thưởng! Đang chờ người chơi khác....
+    ChooseExhibit: Chọn một Chứng Vật
+    CancelStage: Xác Nhận Hủy
+    RemoveCard: 'Đã Xóa: {0}'
+    SkipOne: Bỏ Qua Phần Thưởng
+    ConfirmStage: Chuyển Tới Chương Kế
+  Status:
+    Inactive: (Không Hoạt Động)
+    Duration: (Vòng {0})
+  Station:
+    Option: Tùy Chọn {0}
+    ShopSoldOut: '{0} - {1} Vàng (Hết Hàng)'
+    UpgradeCard: 'Nâng Cấp: {0} - {1} Vàng'
+    FinishShopping: Kết Thúc Mua Sắm
+    PaidCardService: '{0}: {1} - {2} Vàng'
+    CarePrompt: Chọn một đồng đội để chữa trị.
+    CareTarget: '{0}: {1}/{2} HP. Có thể hồi phục {3} HP từ việc được chữa trị.'
+    ShopItem: '{0} - {1} Vàng'
+    RemoveCard: 'Xóa Thẻ: {0} - {1} Vàng'
+  Save:
+    RetryHint: Nếu đồng ý, trò chơi sẽ thử lưu ngay khi có thể, ngược lại sẽ giữ tệp
+      lưu cũ.
+    ResultFailed: Lưu kết quả thất bại, dữ liệu hiện tại được giữ nguyên. Vui lòng
+      kiểm tra dung lượng lưu trữ và thử lại.
+    Failed: Lưu thất bại nhiều lần, tệp lưu cũ vẫn còn, thử lưu lại?
+  Lobby:
+    UnsupportedSize: Phòng chỉ có thể chứa từ 2 - 4 người.
